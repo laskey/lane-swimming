@@ -1,85 +1,6 @@
 {
-    "last_updated": "2026-12-11 02:25:15",
+    "last_updated": "2026-12-12 02:21:17",
     "swim_times": [
-        {
-            "date": "2026-12-11",
-            "pool_name": "North Toronto",
-            "swim_type": "Lane Swim",
-            "time": "07:00 AM - 08:30 AM"
-        },
-        {
-            "date": "2026-12-11",
-            "pool_name": "Piccininni",
-            "swim_type": "Lane Swim",
-            "time": "07:00 AM - 08:15 AM"
-        },
-        {
-            "date": "2026-12-11",
-            "pool_name": "Wallace Emerson",
-            "swim_type": "Lane Swim",
-            "time": "07:00 AM - 09:00 AM"
-        },
-        {
-            "date": "2026-12-11",
-            "pool_name": "Piccininni",
-            "swim_type": "Lane Swim",
-            "time": "10:30 AM - 04:15 PM"
-        },
-        {
-            "date": "2026-12-11",
-            "pool_name": "North Toronto",
-            "swim_type": "Lane Swim",
-            "time": "11:15 AM - 02:00 PM"
-        },
-        {
-            "date": "2026-12-11",
-            "pool_name": "Piccininni",
-            "swim_type": "Leisure Swim",
-            "time": "12:45 PM - 01:45 PM",
-            "variant": "Preschool"
-        },
-        {
-            "date": "2026-12-11",
-            "pool_name": "Wallace Emerson",
-            "swim_type": "Lane Swim",
-            "time": "02:15 PM - 03:15 PM"
-        },
-        {
-            "date": "2026-12-11",
-            "pool_name": "Wallace Emerson",
-            "swim_type": "Leisure Swim",
-            "time": "05:15 PM - 06:30 PM"
-        },
-        {
-            "date": "2026-12-11",
-            "pool_name": "Piccininni",
-            "swim_type": "Leisure Swim",
-            "time": "06:00 PM - 08:00 PM"
-        },
-        {
-            "date": "2026-12-11",
-            "pool_name": "North Toronto",
-            "swim_type": "Leisure Swim",
-            "time": "06:30 PM - 07:45 PM"
-        },
-        {
-            "date": "2026-12-11",
-            "pool_name": "North Toronto",
-            "swim_type": "Lane Swim",
-            "time": "08:00 PM - 09:30 PM"
-        },
-        {
-            "date": "2026-12-11",
-            "pool_name": "Wallace Emerson",
-            "swim_type": "Lane Swim",
-            "time": "08:00 PM - 09:00 PM"
-        },
-        {
-            "date": "2026-12-11",
-            "pool_name": "Piccininni",
-            "swim_type": "Lane Swim",
-            "time": "08:15 PM - 09:30 PM"
-        },
         {
             "date": "2026-12-12",
             "pool_name": "Hillcrest Community Centre",
@@ -94,12 +15,6 @@
         },
         {
             "date": "2026-12-12",
-            "pool_name": "Wallace Emerson",
-            "swim_type": "Lane Swim",
-            "time": "01:45 PM - 02:45 PM"
-        },
-        {
-            "date": "2026-12-12",
             "pool_name": "North Toronto",
             "swim_type": "Leisure Swim",
             "time": "02:00 PM - 03:30 PM"
@@ -109,12 +24,6 @@
             "pool_name": "Hillcrest Community Centre",
             "swim_type": "Lane Swim",
             "time": "03:00 PM - 04:30 PM"
-        },
-        {
-            "date": "2026-12-12",
-            "pool_name": "Wallace Emerson",
-            "swim_type": "Leisure Swim",
-            "time": "03:00 PM - 04:00 PM"
         },
         {
             "date": "2026-12-12",
@@ -390,6 +299,12 @@
         },
         {
             "date": "2026-12-17",
+            "pool_name": "Piccininni",
+            "swim_type": "Lane Swim",
+            "time": "11:15 AM - 03:15 PM"
+        },
+        {
+            "date": "2026-12-17",
             "pool_name": "North Toronto",
             "swim_type": "Lane Swim",
             "time": "12:00 PM - 02:30 PM"
@@ -413,6 +328,12 @@
             "time": "08:00 PM - 09:00 PM"
         },
         {
+            "date": "2026-12-17",
+            "pool_name": "Piccininni",
+            "swim_type": "Lane Swim",
+            "time": "08:30 PM - 09:30 PM"
+        },
+        {
             "date": "2026-12-18",
             "pool_name": "North Toronto",
             "swim_type": "Lane Swim",
@@ -434,7 +355,7 @@
             "date": "2026-12-18",
             "pool_name": "Piccininni",
             "swim_type": "Lane Swim",
-            "time": "10:30 AM - 04:15 PM"
+            "time": "10:30 AM - 02:45 PM"
         },
         {
             "date": "2026-12-18",
