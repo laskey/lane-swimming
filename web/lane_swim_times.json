@@ -1,42 +1,6 @@
 {
-    "last_updated": "2026-12-13 00:47:34",
+    "last_updated": "2026-12-14 00:23:49",
     "swim_times": [
-        {
-            "date": "2026-12-13",
-            "pool_name": "Piccininni",
-            "swim_type": "Leisure Swim",
-            "time": "01:15 PM - 04:00 PM"
-        },
-        {
-            "date": "2026-12-13",
-            "pool_name": "Wallace Emerson",
-            "swim_type": "Lane Swim",
-            "time": "01:45 PM - 02:45 PM"
-        },
-        {
-            "date": "2026-12-13",
-            "pool_name": "North Toronto",
-            "swim_type": "Leisure Swim",
-            "time": "02:00 PM - 03:30 PM"
-        },
-        {
-            "date": "2026-12-13",
-            "pool_name": "Wallace Emerson",
-            "swim_type": "Leisure Swim",
-            "time": "03:00 PM - 04:00 PM"
-        },
-        {
-            "date": "2026-12-13",
-            "pool_name": "North Toronto",
-            "swim_type": "Lane Swim",
-            "time": "03:45 PM - 05:15 PM"
-        },
-        {
-            "date": "2026-12-13",
-            "pool_name": "Piccininni",
-            "swim_type": "Lane Swim",
-            "time": "04:15 PM - 05:15 PM"
-        },
         {
             "date": "2026-12-14",
             "pool_name": "North Toronto",
@@ -48,19 +12,6 @@
             "pool_name": "Piccininni",
             "swim_type": "Lane Swim",
             "time": "07:00 AM - 09:15 AM"
-        },
-        {
-            "date": "2026-12-14",
-            "pool_name": "Wallace Emerson",
-            "swim_type": "Lane Swim",
-            "time": "08:00 AM - 09:30 AM"
-        },
-        {
-            "date": "2026-12-14",
-            "pool_name": "Wallace Emerson",
-            "swim_type": "Leisure Swim",
-            "time": "09:30 AM - 11:00 AM",
-            "variant": "Preschool"
         },
         {
             "date": "2026-12-14",
@@ -83,21 +34,9 @@
         },
         {
             "date": "2026-12-14",
-            "pool_name": "Wallace Emerson",
-            "swim_type": "Lane Swim",
-            "time": "02:15 PM - 03:15 PM"
-        },
-        {
-            "date": "2026-12-14",
             "pool_name": "Piccininni",
             "swim_type": "Lane Swim",
             "time": "06:30 PM - 09:30 PM"
-        },
-        {
-            "date": "2026-12-14",
-            "pool_name": "Wallace Emerson",
-            "swim_type": "Lane Swim",
-            "time": "08:00 PM - 09:00 PM"
         },
         {
             "date": "2026-12-15",
@@ -115,13 +54,13 @@
             "date": "2026-12-15",
             "pool_name": "Wallace Emerson",
             "swim_type": "Lane Swim",
-            "time": "07:00 AM - 08:45 AM"
+            "time": "07:00 AM - 08:15 AM"
         },
         {
             "date": "2026-12-15",
             "pool_name": "Wallace Emerson",
             "swim_type": "Leisure Swim",
-            "time": "08:45 AM - 09:45 AM",
+            "time": "09:30 AM - 10:45 AM",
             "variant": "Preschool"
         },
         {
@@ -129,6 +68,12 @@
             "pool_name": "North Toronto",
             "swim_type": "Lane Swim",
             "time": "12:00 PM - 02:30 PM"
+        },
+        {
+            "date": "2026-12-15",
+            "pool_name": "Wallace Emerson",
+            "swim_type": "Lane Swim",
+            "time": "12:00 PM - 03:00 PM"
         },
         {
             "date": "2026-12-15",
@@ -147,7 +92,13 @@
             "date": "2026-12-15",
             "pool_name": "Wallace Emerson",
             "swim_type": "Lane Swim",
-            "time": "02:30 PM - 03:15 PM"
+            "time": "05:00 PM - 06:15 PM"
+        },
+        {
+            "date": "2026-12-15",
+            "pool_name": "Wallace Emerson",
+            "swim_type": "Leisure Swim",
+            "time": "06:30 PM - 07:45 PM"
         },
         {
             "date": "2026-12-15",
@@ -183,7 +134,7 @@
             "date": "2026-12-16",
             "pool_name": "Wallace Emerson",
             "swim_type": "Lane Swim",
-            "time": "07:00 AM - 08:45 AM"
+            "time": "07:00 AM - 08:15 AM"
         },
         {
             "date": "2026-12-16",
@@ -196,7 +147,7 @@
             "date": "2026-12-16",
             "pool_name": "Wallace Emerson",
             "swim_type": "Leisure Swim",
-            "time": "08:45 AM - 09:45 AM",
+            "time": "09:30 AM - 10:45 AM",
             "variant": "Preschool"
         },
         {
@@ -213,6 +164,12 @@
         },
         {
             "date": "2026-12-16",
+            "pool_name": "Wallace Emerson",
+            "swim_type": "Lane Swim",
+            "time": "12:15 PM - 03:15 PM"
+        },
+        {
+            "date": "2026-12-16",
             "pool_name": "Piccininni",
             "swim_type": "Leisure Swim",
             "time": "12:45 PM - 01:45 PM",
@@ -220,21 +177,9 @@
         },
         {
             "date": "2026-12-16",
-            "pool_name": "Wallace Emerson",
-            "swim_type": "Lane Swim",
-            "time": "02:30 PM - 03:15 PM"
-        },
-        {
-            "date": "2026-12-16",
             "pool_name": "Piccininni",
             "swim_type": "Lane Swim",
             "time": "06:30 PM - 09:30 PM"
-        },
-        {
-            "date": "2026-12-16",
-            "pool_name": "Wallace Emerson",
-            "swim_type": "Lane Swim",
-            "time": "08:00 PM - 09:00 PM"
         },
         {
             "date": "2026-12-17",
@@ -252,14 +197,20 @@
             "date": "2026-12-17",
             "pool_name": "Wallace Emerson",
             "swim_type": "Lane Swim",
-            "time": "07:00 AM - 09:30 AM"
+            "time": "07:00 AM - 09:00 AM"
         },
         {
             "date": "2026-12-17",
             "pool_name": "Wallace Emerson",
             "swim_type": "Leisure Swim",
-            "time": "09:30 AM - 11:00 AM",
+            "time": "09:15 AM - 10:30 AM",
             "variant": "Preschool"
+        },
+        {
+            "date": "2026-12-17",
+            "pool_name": "Wallace Emerson",
+            "swim_type": "Lane Swim",
+            "time": "10:45 AM - 12:45 PM"
         },
         {
             "date": "2026-12-17",
@@ -281,6 +232,18 @@
         },
         {
             "date": "2026-12-17",
+            "pool_name": "Wallace Emerson",
+            "swim_type": "Lane Swim",
+            "time": "05:00 PM - 06:15 PM"
+        },
+        {
+            "date": "2026-12-17",
+            "pool_name": "Wallace Emerson",
+            "swim_type": "Leisure Swim",
+            "time": "06:30 PM - 07:45 PM"
+        },
+        {
+            "date": "2026-12-17",
             "pool_name": "North Toronto",
             "swim_type": "Lane Swim",
             "time": "08:00 PM - 09:30 PM"
@@ -308,12 +271,6 @@
             "pool_name": "Piccininni",
             "swim_type": "Lane Swim",
             "time": "07:00 AM - 08:15 AM"
-        },
-        {
-            "date": "2026-12-18",
-            "pool_name": "Wallace Emerson",
-            "swim_type": "Lane Swim",
-            "time": "07:00 AM - 09:00 AM"
         },
         {
             "date": "2026-12-18",
@@ -336,21 +293,15 @@
         },
         {
             "date": "2026-12-18",
-            "pool_name": "Wallace Emerson",
-            "swim_type": "Lane Swim",
-            "time": "02:15 PM - 03:15 PM"
-        },
-        {
-            "date": "2026-12-18",
-            "pool_name": "Wallace Emerson",
-            "swim_type": "Leisure Swim",
-            "time": "05:15 PM - 06:30 PM"
-        },
-        {
-            "date": "2026-12-18",
             "pool_name": "Piccininni",
             "swim_type": "Leisure Swim",
             "time": "06:00 PM - 08:00 PM"
+        },
+        {
+            "date": "2026-12-18",
+            "pool_name": "Wallace Emerson",
+            "swim_type": "Leisure Swim",
+            "time": "06:15 PM - 07:45 PM"
         },
         {
             "date": "2026-12-18",
@@ -378,15 +329,21 @@
         },
         {
             "date": "2026-12-19",
-            "pool_name": "Piccininni",
-            "swim_type": "Leisure Swim",
-            "time": "01:15 PM - 04:00 PM"
+            "pool_name": "Wallace Emerson",
+            "swim_type": "Lane Swim",
+            "time": "10:00 AM - 12:00 PM"
         },
         {
             "date": "2026-12-19",
             "pool_name": "Wallace Emerson",
-            "swim_type": "Lane Swim",
-            "time": "01:45 PM - 02:45 PM"
+            "swim_type": "Leisure Swim",
+            "time": "12:15 PM - 02:00 PM"
+        },
+        {
+            "date": "2026-12-19",
+            "pool_name": "Piccininni",
+            "swim_type": "Leisure Swim",
+            "time": "01:15 PM - 04:00 PM"
         },
         {
             "date": "2026-12-19",
@@ -397,8 +354,8 @@
         {
             "date": "2026-12-19",
             "pool_name": "Wallace Emerson",
-            "swim_type": "Leisure Swim",
-            "time": "03:00 PM - 04:00 PM"
+            "swim_type": "Lane Swim",
+            "time": "02:15 PM - 03:45 PM"
         },
         {
             "date": "2026-12-19",
@@ -420,21 +377,9 @@
         },
         {
             "date": "2026-12-20",
-            "pool_name": "Wallace Emerson",
-            "swim_type": "Lane Swim",
-            "time": "01:45 PM - 02:45 PM"
-        },
-        {
-            "date": "2026-12-20",
             "pool_name": "North Toronto",
             "swim_type": "Leisure Swim",
             "time": "02:00 PM - 03:30 PM"
-        },
-        {
-            "date": "2026-12-20",
-            "pool_name": "Wallace Emerson",
-            "swim_type": "Leisure Swim",
-            "time": "03:00 PM - 04:00 PM"
         },
         {
             "date": "2026-12-20",
@@ -464,14 +409,20 @@
             "date": "2026-12-21",
             "pool_name": "Wallace Emerson",
             "swim_type": "Lane Swim",
-            "time": "08:00 AM - 09:30 AM"
+            "time": "07:00 AM - 09:00 AM"
         },
         {
             "date": "2026-12-21",
             "pool_name": "Wallace Emerson",
             "swim_type": "Leisure Swim",
-            "time": "09:30 AM - 11:00 AM",
+            "time": "09:15 AM - 10:30 AM",
             "variant": "Preschool"
+        },
+        {
+            "date": "2026-12-21",
+            "pool_name": "Wallace Emerson",
+            "swim_type": "Lane Swim",
+            "time": "10:45 AM - 12:45 PM"
         },
         {
             "date": "2026-12-21",
@@ -500,9 +451,21 @@
         },
         {
             "date": "2026-12-21",
+            "pool_name": "Wallace Emerson",
+            "swim_type": "Lane Swim",
+            "time": "05:00 PM - 06:15 PM"
+        },
+        {
+            "date": "2026-12-21",
             "pool_name": "Piccininni",
             "swim_type": "Lane Swim",
             "time": "06:30 PM - 09:30 PM"
+        },
+        {
+            "date": "2026-12-21",
+            "pool_name": "Wallace Emerson",
+            "swim_type": "Leisure Swim",
+            "time": "06:30 PM - 07:45 PM"
         },
         {
             "date": "2026-12-21",
@@ -526,13 +489,13 @@
             "date": "2026-12-22",
             "pool_name": "Wallace Emerson",
             "swim_type": "Lane Swim",
-            "time": "07:00 AM - 08:45 AM"
+            "time": "07:00 AM - 08:15 AM"
         },
         {
             "date": "2026-12-22",
             "pool_name": "Wallace Emerson",
             "swim_type": "Leisure Swim",
-            "time": "08:45 AM - 09:45 AM",
+            "time": "09:30 AM - 10:45 AM",
             "variant": "Preschool"
         },
         {
@@ -540,6 +503,12 @@
             "pool_name": "North Toronto",
             "swim_type": "Lane Swim",
             "time": "12:00 PM - 02:30 PM"
+        },
+        {
+            "date": "2026-12-22",
+            "pool_name": "Wallace Emerson",
+            "swim_type": "Lane Swim",
+            "time": "12:00 PM - 03:00 PM"
         },
         {
             "date": "2026-12-22",
@@ -558,7 +527,13 @@
             "date": "2026-12-22",
             "pool_name": "Wallace Emerson",
             "swim_type": "Lane Swim",
-            "time": "02:30 PM - 03:15 PM"
+            "time": "05:00 PM - 06:15 PM"
+        },
+        {
+            "date": "2026-12-22",
+            "pool_name": "Wallace Emerson",
+            "swim_type": "Leisure Swim",
+            "time": "06:30 PM - 07:45 PM"
         },
         {
             "date": "2026-12-22",
@@ -594,7 +569,7 @@
             "date": "2026-12-23",
             "pool_name": "Wallace Emerson",
             "swim_type": "Lane Swim",
-            "time": "07:00 AM - 08:45 AM"
+            "time": "07:00 AM - 08:15 AM"
         },
         {
             "date": "2026-12-23",
@@ -607,7 +582,7 @@
             "date": "2026-12-23",
             "pool_name": "Wallace Emerson",
             "swim_type": "Leisure Swim",
-            "time": "08:45 AM - 09:45 AM",
+            "time": "09:30 AM - 10:45 AM",
             "variant": "Preschool"
         },
         {
@@ -624,6 +599,12 @@
         },
         {
             "date": "2026-12-23",
+            "pool_name": "Wallace Emerson",
+            "swim_type": "Lane Swim",
+            "time": "12:15 PM - 03:15 PM"
+        },
+        {
+            "date": "2026-12-23",
             "pool_name": "Piccininni",
             "swim_type": "Leisure Swim",
             "time": "12:45 PM - 01:45 PM",
@@ -633,13 +614,19 @@
             "date": "2026-12-23",
             "pool_name": "Wallace Emerson",
             "swim_type": "Lane Swim",
-            "time": "02:30 PM - 03:15 PM"
+            "time": "05:00 PM - 06:15 PM"
         },
         {
             "date": "2026-12-23",
             "pool_name": "Piccininni",
             "swim_type": "Lane Swim",
             "time": "06:30 PM - 09:30 PM"
+        },
+        {
+            "date": "2026-12-23",
+            "pool_name": "Wallace Emerson",
+            "swim_type": "Leisure Swim",
+            "time": "06:30 PM - 07:45 PM"
         },
         {
             "date": "2026-12-23",
@@ -663,14 +650,20 @@
             "date": "2026-12-24",
             "pool_name": "Wallace Emerson",
             "swim_type": "Lane Swim",
-            "time": "07:00 AM - 09:30 AM"
+            "time": "07:00 AM - 09:00 AM"
         },
         {
             "date": "2026-12-24",
             "pool_name": "Wallace Emerson",
             "swim_type": "Leisure Swim",
-            "time": "09:30 AM - 11:00 AM",
+            "time": "09:15 AM - 10:30 AM",
             "variant": "Preschool"
+        },
+        {
+            "date": "2026-12-24",
+            "pool_name": "Wallace Emerson",
+            "swim_type": "Lane Swim",
+            "time": "10:45 AM - 12:45 PM"
         },
         {
             "date": "2026-12-24",
@@ -699,15 +692,21 @@
         },
         {
             "date": "2026-12-27",
-            "pool_name": "Piccininni",
-            "swim_type": "Leisure Swim",
-            "time": "01:15 PM - 04:00 PM"
+            "pool_name": "Wallace Emerson",
+            "swim_type": "Lane Swim",
+            "time": "10:00 AM - 12:00 PM"
         },
         {
             "date": "2026-12-27",
             "pool_name": "Wallace Emerson",
-            "swim_type": "Lane Swim",
-            "time": "01:45 PM - 02:45 PM"
+            "swim_type": "Leisure Swim",
+            "time": "12:15 PM - 02:00 PM"
+        },
+        {
+            "date": "2026-12-27",
+            "pool_name": "Piccininni",
+            "swim_type": "Leisure Swim",
+            "time": "01:15 PM - 04:00 PM"
         },
         {
             "date": "2026-12-27",
@@ -718,8 +717,8 @@
         {
             "date": "2026-12-27",
             "pool_name": "Wallace Emerson",
-            "swim_type": "Leisure Swim",
-            "time": "03:00 PM - 04:00 PM"
+            "swim_type": "Lane Swim",
+            "time": "02:15 PM - 03:45 PM"
         },
         {
             "date": "2026-12-27",
@@ -749,14 +748,20 @@
             "date": "2026-12-28",
             "pool_name": "Wallace Emerson",
             "swim_type": "Lane Swim",
-            "time": "08:00 AM - 09:30 AM"
+            "time": "07:00 AM - 09:00 AM"
         },
         {
             "date": "2026-12-28",
             "pool_name": "Wallace Emerson",
             "swim_type": "Leisure Swim",
-            "time": "09:30 AM - 11:00 AM",
+            "time": "09:15 AM - 10:30 AM",
             "variant": "Preschool"
+        },
+        {
+            "date": "2026-12-28",
+            "pool_name": "Wallace Emerson",
+            "swim_type": "Lane Swim",
+            "time": "10:45 AM - 12:45 PM"
         },
         {
             "date": "2026-12-28",
@@ -785,9 +790,21 @@
         },
         {
             "date": "2026-12-28",
+            "pool_name": "Wallace Emerson",
+            "swim_type": "Lane Swim",
+            "time": "05:00 PM - 06:15 PM"
+        },
+        {
+            "date": "2026-12-28",
             "pool_name": "Piccininni",
             "swim_type": "Lane Swim",
             "time": "06:30 PM - 09:30 PM"
+        },
+        {
+            "date": "2026-12-28",
+            "pool_name": "Wallace Emerson",
+            "swim_type": "Leisure Swim",
+            "time": "06:30 PM - 07:45 PM"
         },
         {
             "date": "2026-12-28",
@@ -811,13 +828,13 @@
             "date": "2026-12-29",
             "pool_name": "Wallace Emerson",
             "swim_type": "Lane Swim",
-            "time": "07:00 AM - 08:45 AM"
+            "time": "07:00 AM - 08:15 AM"
         },
         {
             "date": "2026-12-29",
             "pool_name": "Wallace Emerson",
             "swim_type": "Leisure Swim",
-            "time": "08:45 AM - 09:45 AM",
+            "time": "09:30 AM - 10:45 AM",
             "variant": "Preschool"
         },
         {
@@ -825,6 +842,12 @@
             "pool_name": "North Toronto",
             "swim_type": "Lane Swim",
             "time": "12:00 PM - 02:30 PM"
+        },
+        {
+            "date": "2026-12-29",
+            "pool_name": "Wallace Emerson",
+            "swim_type": "Lane Swim",
+            "time": "12:00 PM - 03:00 PM"
         },
         {
             "date": "2026-12-29",
@@ -843,7 +866,13 @@
             "date": "2026-12-29",
             "pool_name": "Wallace Emerson",
             "swim_type": "Lane Swim",
-            "time": "02:30 PM - 03:15 PM"
+            "time": "05:00 PM - 06:15 PM"
+        },
+        {
+            "date": "2026-12-29",
+            "pool_name": "Wallace Emerson",
+            "swim_type": "Leisure Swim",
+            "time": "06:30 PM - 07:45 PM"
         },
         {
             "date": "2026-12-29",
@@ -879,7 +908,7 @@
             "date": "2026-12-30",
             "pool_name": "Wallace Emerson",
             "swim_type": "Lane Swim",
-            "time": "07:00 AM - 08:45 AM"
+            "time": "07:00 AM - 08:15 AM"
         },
         {
             "date": "2026-12-30",
@@ -892,7 +921,7 @@
             "date": "2026-12-30",
             "pool_name": "Wallace Emerson",
             "swim_type": "Leisure Swim",
-            "time": "08:45 AM - 09:45 AM",
+            "time": "09:30 AM - 10:45 AM",
             "variant": "Preschool"
         },
         {
@@ -909,16 +938,16 @@
         },
         {
             "date": "2026-12-30",
+            "pool_name": "Wallace Emerson",
+            "swim_type": "Lane Swim",
+            "time": "12:15 PM - 03:15 PM"
+        },
+        {
+            "date": "2026-12-30",
             "pool_name": "Piccininni",
             "swim_type": "Leisure Swim",
             "time": "12:45 PM - 01:45 PM",
             "variant": "Preschool"
-        },
-        {
-            "date": "2026-12-30",
-            "pool_name": "Wallace Emerson",
-            "swim_type": "Lane Swim",
-            "time": "02:30 PM - 03:15 PM"
         },
         {
             "date": "2026-12-30",
@@ -942,14 +971,20 @@
             "date": "2026-12-31",
             "pool_name": "Wallace Emerson",
             "swim_type": "Lane Swim",
-            "time": "07:00 AM - 09:30 AM"
+            "time": "07:00 AM - 09:00 AM"
         },
         {
             "date": "2026-12-31",
             "pool_name": "Wallace Emerson",
             "swim_type": "Leisure Swim",
-            "time": "09:30 AM - 11:00 AM",
+            "time": "09:15 AM - 10:30 AM",
             "variant": "Preschool"
+        },
+        {
+            "date": "2026-12-31",
+            "pool_name": "Wallace Emerson",
+            "swim_type": "Lane Swim",
+            "time": "10:45 AM - 12:45 PM"
         },
         {
             "date": "2026-12-31",
@@ -978,6 +1013,18 @@
         },
         {
             "date": "2027-01-02",
+            "pool_name": "Wallace Emerson",
+            "swim_type": "Lane Swim",
+            "time": "10:00 AM - 12:00 PM"
+        },
+        {
+            "date": "2027-01-02",
+            "pool_name": "Wallace Emerson",
+            "swim_type": "Leisure Swim",
+            "time": "12:15 PM - 02:00 PM"
+        },
+        {
+            "date": "2027-01-02",
             "pool_name": "Piccininni",
             "swim_type": "Leisure Swim",
             "time": "01:15 PM - 04:00 PM"
@@ -987,6 +1034,12 @@
             "pool_name": "North Toronto",
             "swim_type": "Leisure Swim",
             "time": "02:00 PM - 03:30 PM"
+        },
+        {
+            "date": "2027-01-02",
+            "pool_name": "Wallace Emerson",
+            "swim_type": "Lane Swim",
+            "time": "02:15 PM - 03:45 PM"
         },
         {
             "date": "2027-01-02",
@@ -1002,6 +1055,18 @@
         },
         {
             "date": "2027-01-03",
+            "pool_name": "Wallace Emerson",
+            "swim_type": "Lane Swim",
+            "time": "10:00 AM - 12:00 PM"
+        },
+        {
+            "date": "2027-01-03",
+            "pool_name": "Wallace Emerson",
+            "swim_type": "Leisure Swim",
+            "time": "12:15 PM - 02:00 PM"
+        },
+        {
+            "date": "2027-01-03",
             "pool_name": "Piccininni",
             "swim_type": "Leisure Swim",
             "time": "01:15 PM - 04:00 PM"
@@ -1014,12 +1079,208 @@
         },
         {
             "date": "2027-01-03",
+            "pool_name": "Wallace Emerson",
+            "swim_type": "Lane Swim",
+            "time": "02:15 PM - 03:45 PM"
+        },
+        {
+            "date": "2027-01-03",
             "pool_name": "North Toronto",
             "swim_type": "Lane Swim",
             "time": "03:45 PM - 05:15 PM"
         },
         {
             "date": "2027-01-03",
+            "pool_name": "Piccininni",
+            "swim_type": "Lane Swim",
+            "time": "04:15 PM - 05:15 PM"
+        },
+        {
+            "date": "2027-01-04",
+            "pool_name": "Piccininni",
+            "swim_type": "Lane Swim",
+            "time": "07:00 AM - 09:15 AM"
+        },
+        {
+            "date": "2027-01-04",
+            "pool_name": "Piccininni",
+            "swim_type": "Lane Swim",
+            "time": "11:15 AM - 03:15 PM"
+        },
+        {
+            "date": "2027-01-04",
+            "pool_name": "Piccininni",
+            "swim_type": "Leisure Swim",
+            "time": "12:45 PM - 01:45 PM",
+            "variant": "Preschool"
+        },
+        {
+            "date": "2027-01-04",
+            "pool_name": "Piccininni",
+            "swim_type": "Leisure Swim",
+            "time": "12:45 PM - 01:45 PM",
+            "variant": "Preschool"
+        },
+        {
+            "date": "2027-01-04",
+            "pool_name": "Piccininni",
+            "swim_type": "Lane Swim",
+            "time": "08:30 PM - 09:30 PM"
+        },
+        {
+            "date": "2027-01-05",
+            "pool_name": "Piccininni",
+            "swim_type": "Lane Swim",
+            "time": "07:00 AM - 08:15 AM"
+        },
+        {
+            "date": "2027-01-05",
+            "pool_name": "Piccininni",
+            "swim_type": "Lane Swim",
+            "time": "12:15 PM - 03:15 PM"
+        },
+        {
+            "date": "2027-01-05",
+            "pool_name": "Piccininni",
+            "swim_type": "Leisure Swim",
+            "time": "12:45 PM - 01:45 PM",
+            "variant": "Preschool"
+        },
+        {
+            "date": "2027-01-05",
+            "pool_name": "Piccininni",
+            "swim_type": "Leisure Swim",
+            "time": "12:45 PM - 01:45 PM",
+            "variant": "Preschool"
+        },
+        {
+            "date": "2027-01-05",
+            "pool_name": "Piccininni",
+            "swim_type": "Lane Swim",
+            "time": "08:30 PM - 09:30 PM"
+        },
+        {
+            "date": "2027-01-06",
+            "pool_name": "Piccininni",
+            "swim_type": "Lane Swim",
+            "time": "07:00 AM - 08:15 AM"
+        },
+        {
+            "date": "2027-01-06",
+            "pool_name": "Piccininni",
+            "swim_type": "Lane Swim",
+            "time": "12:15 PM - 03:15 PM"
+        },
+        {
+            "date": "2027-01-06",
+            "pool_name": "Piccininni",
+            "swim_type": "Leisure Swim",
+            "time": "12:45 PM - 01:45 PM",
+            "variant": "Preschool"
+        },
+        {
+            "date": "2027-01-06",
+            "pool_name": "Piccininni",
+            "swim_type": "Leisure Swim",
+            "time": "12:45 PM - 01:45 PM",
+            "variant": "Preschool"
+        },
+        {
+            "date": "2027-01-06",
+            "pool_name": "Piccininni",
+            "swim_type": "Lane Swim",
+            "time": "08:30 PM - 09:30 PM"
+        },
+        {
+            "date": "2027-01-07",
+            "pool_name": "Piccininni",
+            "swim_type": "Lane Swim",
+            "time": "07:00 AM - 09:15 AM"
+        },
+        {
+            "date": "2027-01-07",
+            "pool_name": "Piccininni",
+            "swim_type": "Lane Swim",
+            "time": "11:15 AM - 03:15 PM"
+        },
+        {
+            "date": "2027-01-07",
+            "pool_name": "Piccininni",
+            "swim_type": "Leisure Swim",
+            "time": "12:45 PM - 01:45 PM",
+            "variant": "Preschool"
+        },
+        {
+            "date": "2027-01-07",
+            "pool_name": "Piccininni",
+            "swim_type": "Leisure Swim",
+            "time": "12:45 PM - 01:45 PM",
+            "variant": "Preschool"
+        },
+        {
+            "date": "2027-01-07",
+            "pool_name": "Piccininni",
+            "swim_type": "Lane Swim",
+            "time": "08:30 PM - 09:30 PM"
+        },
+        {
+            "date": "2027-01-08",
+            "pool_name": "Piccininni",
+            "swim_type": "Lane Swim",
+            "time": "07:00 AM - 08:15 AM"
+        },
+        {
+            "date": "2027-01-08",
+            "pool_name": "Piccininni",
+            "swim_type": "Lane Swim",
+            "time": "12:15 PM - 03:15 PM"
+        },
+        {
+            "date": "2027-01-08",
+            "pool_name": "Piccininni",
+            "swim_type": "Leisure Swim",
+            "time": "12:45 PM - 01:45 PM",
+            "variant": "Preschool"
+        },
+        {
+            "date": "2027-01-08",
+            "pool_name": "Piccininni",
+            "swim_type": "Leisure Swim",
+            "time": "12:45 PM - 01:45 PM",
+            "variant": "Preschool"
+        },
+        {
+            "date": "2027-01-08",
+            "pool_name": "Piccininni",
+            "swim_type": "Leisure Swim",
+            "time": "06:00 PM - 08:00 PM"
+        },
+        {
+            "date": "2027-01-08",
+            "pool_name": "Piccininni",
+            "swim_type": "Lane Swim",
+            "time": "08:15 PM - 09:30 PM"
+        },
+        {
+            "date": "2027-01-09",
+            "pool_name": "Piccininni",
+            "swim_type": "Leisure Swim",
+            "time": "01:15 PM - 04:00 PM"
+        },
+        {
+            "date": "2027-01-09",
+            "pool_name": "Piccininni",
+            "swim_type": "Lane Swim",
+            "time": "04:15 PM - 05:15 PM"
+        },
+        {
+            "date": "2027-01-10",
+            "pool_name": "Piccininni",
+            "swim_type": "Leisure Swim",
+            "time": "01:15 PM - 04:00 PM"
+        },
+        {
+            "date": "2027-01-10",
             "pool_name": "Piccininni",
             "swim_type": "Lane Swim",
             "time": "04:15 PM - 05:15 PM"
