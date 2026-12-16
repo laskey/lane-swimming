@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-16 02:14:59",
+    "last_updated": "2026-12-16 17:28:18",
     "swim_times": [
         {
             "date": "2026-12-16",
@@ -112,18 +112,6 @@
             "pool_name": "Wallace Emerson",
             "swim_type": "Lane Swim",
             "time": "02:15 PM - 03:15 PM"
-        },
-        {
-            "date": "2026-12-17",
-            "pool_name": "Wallace Emerson",
-            "swim_type": "Lane Swim",
-            "time": "05:00 PM - 06:15 PM"
-        },
-        {
-            "date": "2026-12-17",
-            "pool_name": "Wallace Emerson",
-            "swim_type": "Leisure Swim",
-            "time": "06:30 PM - 07:45 PM"
         },
         {
             "date": "2026-12-17",
